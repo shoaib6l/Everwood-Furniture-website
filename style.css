@@ -1,0 +1,641 @@
+body {
+    background-color: rgb(251, 246, 239);
+    
+}
+html, body{
+  overflow-x: hidden;
+}
+
+/* primary font */
+.playfair-display {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+}
+
+/* secondary font */
+.poppins-regular {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Announcment bar */
+.Announcmentt {
+    width: 100%;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(234, 215, 195);
+
+}
+
+.Announcmentt div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+
+}
+
+.Announcmentt div p {
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+.Announcmentt div i {
+    font-size: 20px;
+}
+
+/* Announcement bar respomsive */
+@media(max-width: 768px) {
+    .Announcmentt {
+        height: 50px;
+    }
+
+    .Announcmentt div {
+        gap: 8px;
+        padding-left: 6px;
+        padding-right: 6px;
+        padding-top: 16px;
+    }
+
+    .Announcmentt div p {
+        font-size: 12px;
+        margin-top: 12px;
+    }
+
+    .Announcmentt div i {
+        font-size: 14px;
+    }
+}
+
+
+/* Navbar */
+.my-custom-nav {
+    background-color: rgb(220, 224, 217) !important;
+}
+
+.nav-icon {
+    font-size: 28px;
+    transition: all 0.4s;
+}
+
+.nav-icon:hover {
+    color: green;
+}
+
+.nav-words {
+    transition: all 0.4s;
+}
+
+.nav-words:hover {
+    color: green !important;
+}
+
+
+/* catogries */
+.by-catogries {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-top: 28px;
+}
+
+.by-catogries-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.by-catogries-div img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.by-catogries-div h4 {
+    font-size: 18px;
+}
+
+
+/* heading */
+.headings {
+    font-size: 44px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+    .headings {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+}
+
+
+/* Collection */
+.Collections-para {
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    .Collections-para {
+        font-size: 14px;
+    }
+}
+
+.Collections-div {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+}
+
+.Collections-div img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.4s;
+}
+
+.Collections-div img:hover {
+    scale: 1.2;
+}
+
+.Collections-div p {
+    font-size: 18px;
+    font-weight: 700;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transform: translate(20%, 0);
+}
+
+
+/* layout1 */
+.layoutt1 {
+    margin-top: 36px;
+}
+
+.layout1-div {
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+}
+
+.layout1-div img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.layout1-div2 {
+    width: 50%;
+    height: 290px;
+    overflow: hidden;
+}
+
+.layout1-div2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .layout1-div {
+        height: 350px;
+    }
+
+
+
+    .layout1-div2 {
+        height: 165px;
+    }
+
+
+}
+
+/* product card  */
+.product-cardd {
+    width: 100%;
+    height: 500px;
+    margin-top: 40px;
+    padding-bottom: 30px;
+    padding-left: 36px;
+    padding-right: 36px;
+}
+
+.product-cardd .swiper-slide {
+    /* text-align: center; */
+    /* font-size: 18px; */
+    /* background-color: grey; */
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    height: 470px;
+}
+
+.product-cardd-div {
+    height: 100%;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(220, 224, 217);
+}
+
+.product-cardd-div img {
+    height: 350px;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+.product-cardd-div p {
+    font-size: 14px;
+    padding: 8px 16px;
+    text-align: center;
+}
+
+.product-cardd-divv {
+    display: flex;
+    gap: 30px;
+    text-align: center;
+    padding: 8px 16px;
+}
+
+.product-cardd-divv h4 {
+    font-size: 18px;
+}
+
+.product-cardd-divv h4:nth-child(1) {
+    color: green;
+}
+
+.product-cardd-divv h4:nth-child(2) {
+    color: red;
+}
+
+.product-cardd .swiper-button-next svg path,
+.product-cardd .swiper-button-prev svg path {
+    transform: scale(0.6);
+    transform-origin: center;
+}
+
+
+.product-cardd .swiper-button-next,
+.product-cardd .swiper-button-prev {
+    color: white;
+    background-color: green;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s;
+}
+
+.cardd-next:hover {
+    background-color: black;
+}
+
+.cardd-prev:hover {
+    background-color: black;
+}
+
+.cardd-pagination {
+    /* Change the active dot color */
+    --swiper-pagination-color: green;
+
+    /* Change the inactive dots color */
+    --swiper-pagination-bullet-inactive-color: #999999;
+
+    /* Make inactive dots more visible (default is 0.2) */
+    --swiper-pagination-bullet-inactive-opacity: 0.5;
+
+    /* Optional: Change the size of all dots */
+    --swiper-pagination-bullet-size: 10px;
+
+    /* Optional: Change the gap between dots */
+    --swiper-pagination-bullet-horizontal-gap: 6px;
+}
+
+@media (max-width: 768px) {
+    .product-cardd {
+        height: 360px;
+    }
+
+    .product-cardd .swiper-slide {
+        /* text-align: center; */
+        /* font-size: 18px; */
+        /* background-color: grey; */
+        /* display: flex; */
+        /* justify-content: center; */
+        /* align-items: center; */
+        height: 330px;
+    }
+
+    .product-cardd-div img {
+        height: 210px;
+    }
+
+    .product-cardd-divv {
+        gap: 24px;
+    }
+
+    .product-cardd-divv h4 {
+        font-size: 14px;
+    }
+
+}
+
+/* achivemet banner */
+.achivement {
+    background-color: rgb(234, 215, 195);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 80px;
+    padding: 40px 18px;
+    /* Thoda proper padding */
+    min-height: 250px;
+    /* IMPORTANT */
+}
+
+.achivement-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.achivement .achivement-div:nth-child(3) img {
+    width: 66px;
+}
+
+.achivement .achivement-div:nth-child(4) img {
+    width: 66px;
+}
+
+.achivement-div img {
+    width: 80px;
+}
+
+.achivement-div p {
+    font-size: 18px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* <!-- testimonials --> */
+.testimoni {
+    width: 100%;
+    height: 400px;
+    margin-top: 36px;
+    padding-bottom: 30px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.testimoni .swiper-slide {
+    /* text-align: center; */
+    /* font-size: 18px; */
+    /* background-color: rgb(220, 224, 217); */
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    height: 370px;
+}
+
+.testimonials {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(220, 224, 217);
+    gap: 12px;
+    border-radius: 36px;
+    padding-left: 18px;
+    padding-right: 18px;
+}
+
+.testimonials h4 {
+    font-size: 18px;
+    text-align: center;
+}
+
+.testimonials p {
+    font-size: 14px;
+    text-align: center;
+}
+
+.testimonials-div {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.testimonials-div img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.testimonials-divv {
+    display: flex;
+}
+
+.testimonials-divv i {
+    font-size: 20px;
+    color: green;
+    gap: 12px;
+}
+
+.testimoni .swiper-button-next svg path,
+.testimoni .swiper-button-prev svg path {
+    transform: scale(0.6);
+    transform-origin: center;
+}
+
+.testimoni .swiper-button-next,
+.testimoni .swiper-button-prev {
+    color: white;
+    background-color: green;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s;
+}
+
+.testimoni-next:hover {
+    background-color: black;
+}
+
+.testimoni-prev:hover {
+    background-color: black;
+}
+
+/* Container for your dots */
+.testimoni-pagination {
+    /* Change the active dot color */
+    --swiper-pagination-color: green;
+
+    /* Change the inactive dots color */
+    --swiper-pagination-bullet-inactive-color: #999999;
+
+    /* Make inactive dots more visible (default is 0.2) */
+    --swiper-pagination-bullet-inactive-opacity: 0.5;
+
+    /* Optional: Change the size of all dots */
+    --swiper-pagination-bullet-size: 10px;
+
+    /* Optional: Change the gap between dots */
+    --swiper-pagination-bullet-horizontal-gap: 6px;
+}
+
+@media (max-width: 768px) {
+    .testimoni {
+        height: 350px;
+    }
+
+    .testimoni .swiper-slide {
+        height: 320px;
+    }
+
+    .testimonials {
+        gap: 9px;
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .testimonials h4 {
+        font-size: 16px;
+    }
+
+    .testimonials p {
+        font-size: 12px;
+    }
+
+
+
+    .testimonials-div {
+        height: 60px;
+        width: 60px;
+    }
+
+
+    .testimonials-divv i {
+        font-size: 16px;
+        gap: 9px;
+    }
+}
+
+/* store location */
+.store {
+    width: 100%;
+    height: 500px;
+}
+
+.store iframe {
+    width: 100%;
+    height: 100%;
+}
+
+@media(max-width: 768px) {
+    .store {
+        height: 320px;
+    }
+}
+
+/* footer */
+footer {
+    background-color: rgb(220, 224, 217);
+    margin-top: 30px;
+    /* margin: 0; */
+    overflow-x: hidden;
+}
+
+.footer-up h3 {
+    font-size: 30px;
+}
+
+.footer-up p {
+    font-size: 14px;
+}
+
+footer a {
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+    transition: all 0.4s;
+}
+
+footer a:hover {
+    color: green;
+}
+
+footer i {
+    font-size: 28px;
+    color: black;
+}
+
+footer i:hover {
+    color: green;
+}
+
+footer section {
+    gap: 68px;
+}
+
+@media (max-width: 768px) {
+
+
+    .footer-up h3 {
+        font-size: 24px;
+    }
+
+
+
+    footer a {
+        font-size: 14px;
+
+    }
+
+
+
+    footer i {
+        font-size: 22px;
+
+    }
+
+    footer section {
+        gap: 40px;
+    }
+
+}
+
+/* email checker */
+#emailError {
+    color: red;
+}
+
+#successmsg {
+    color: green;
+}
